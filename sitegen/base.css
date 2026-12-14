@@ -645,6 +645,9 @@ ${prose_lists}.prose-section li { margin-bottom: 0.35rem; }
   box-shadow: inset 0 -1px 0 var(--cm-border);
 }
 .prose-section tr:nth-child(even) td { background: #fafbfc; }
+@media (hover: hover) {
+  .prose-section tbody tr:hover td { background: rgba($tint_a,0.18); }
+}
 .prose-section td:first-child { font-weight: 500; color: var(--cm-ink); }
 .prose-section td.check {
   color: #0f6b4e;
