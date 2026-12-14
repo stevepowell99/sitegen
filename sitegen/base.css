@@ -631,7 +631,7 @@ ${prose_lists}.prose-section li { margin-bottom: 0.35rem; }
   font-size: 0.92rem; border-radius: var(--radius); overflow: clip;
 }
 .prose-section th, .prose-section td {
-  border: 1px solid var(--cm-border); padding: 0.6rem 0.8rem; text-align: left;
+  border: 1px solid var(--cm-border); padding: 0.4rem 0.8rem; text-align: left;
 }
 .prose-section th {
   background: linear-gradient(135deg, rgba($tint_a,0.12), rgba($tint_b,0.12)), #fff;
@@ -650,6 +650,7 @@ ${prose_lists}.prose-section li { margin-bottom: 0.35rem; }
   color: #0f6b4e;
   font-weight: 800;
   font-size: 1.2rem;
+  line-height: 1;
   text-align: center;
   text-shadow: 0 0 0.01px currentColor;
 }
