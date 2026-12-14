@@ -206,6 +206,14 @@ def page_template(title, nav_html, content_html, footer_html, cfg, css, meta_des
   }}
 }})();
 (function () {{
+  // --nav-height: where sticky table headers stop, kept equal to the navbar's height.
+  const navbar = document.querySelector(".navbar");
+  if (!navbar) return;
+  const setHeight = () => document.documentElement.style.setProperty("--nav-height", navbar.offsetHeight + "px");
+  setHeight();
+  if ("ResizeObserver" in window) new ResizeObserver(setHeight).observe(navbar);
+}})();
+(function () {{
   const headings = document.querySelectorAll("main h1, main h2, main h3");
   if (!headings.length) return;
 
